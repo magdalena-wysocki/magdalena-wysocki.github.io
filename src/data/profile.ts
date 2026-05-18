@@ -205,7 +205,7 @@ I collaborate with groups at Stanford University, Carnegie Mellon University, É
   ],
 
   // ── News ───────────────────────────────────────────────────────────────────
-  news: [
+  news: ([] as NewsItem[]).concat([
     {
       date: "2025",
       text: "Paper accepted at NeurIPS 2025 (video understanding).",
@@ -230,5 +230,5 @@ I collaborate with groups at Stanford University, Carnegie Mellon University, É
       date: "2024",
       text: "Invited oral presentation at ECCV 2024 workshop.",
     },
-  ] satisfies NewsItem[],
+  ]),
 };
