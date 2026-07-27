@@ -6,9 +6,9 @@ tags:
   - research
   - ultrasound
 ---
-I've watched a few research labs and clinicians shop for handheld ultrasound devices and struggle with the choice. Since I use ultrasound in my own research every day and think POCUS will only get more important, I dug into what to look for and what the studies say. This post covers what to weigh when choosing, the devices you'll run into and what the head-to-head studies found about them, and where the field is heading, without recommending a specific device. If the topic interests you, the relevant papers are linked at the end.
+I've watched a few research labs and clinicians shop for handheld ultrasound devices and struggle with the choice. Since I use ultrasound in my own research every day and think Point-of-care ultrasound (POCUS) will only get more important, I dug into what to look for and what the studies say. This post covers what to weigh when choosing, the devices you'll run into and what the head-to-head studies found about them, and where the field is heading, without recommending a specific device. If the topic interests you, the relevant papers are linked at the end.
 
-Point-of-care ultrasound (POCUS) is ultrasound the treating clinician performs and interprets at the bedside and has a potential to be used by the patients at home. Portable ultrasound has been around for years, but the wireless, phone-connected handhelds that define today's market mostly arrived from the mid-2010s on, and they have put ultrasound in far more hands. Part of what makes buying one hard is that no single handheld is best for everything, and the head-to-head studies bear that out.
+POCUS is ultrasound the treating clinician performs and interprets at the bedside and has a potential to be used by the patients at home. Portable ultrasound has been around for years, but the wireless, phone-connected handhelds that define today's market mostly arrived from the mid-2010s on, and they have put ultrasound in far more hands. Part of what makes buying one hard is that no single handheld is best for everything, and the head-to-head studies bear that out.
 
 ## What you're actually buying
 
