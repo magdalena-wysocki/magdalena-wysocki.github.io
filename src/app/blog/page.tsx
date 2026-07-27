@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { profile } from "@/data/profile";
-import { posts } from "@/data/posts";
+import { getAllPosts } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -16,10 +16,8 @@ function formatDate(iso: string) {
   });
 }
 
-export default function BlogPage() {
-  const sorted = [...posts].sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-  );
+export default async function BlogPage() {
+  const posts = await getAllPosts();
 
   return (
     <div className="max-w-3xl mx-auto px-6 py-16">
@@ -28,16 +26,13 @@ export default function BlogPage() {
         Occasional writing on research, ideas, and things I find interesting.
       </p>
 
-      {sorted.length === 0 ? (
+      {posts.length === 0 ? (
         <p className="text-slate-400 text-center py-16">
-          No posts yet — add them in{" "}
-          <code className="text-sm bg-slate-100 px-1.5 py-0.5 rounded">
-            src/data/posts.ts
-          </code>
+          No posts yet — add markdown files in content/posts/
         </p>
       ) : (
         <div className="divide-y divide-slate-100">
-          {sorted.map((post) => (
+          {posts.map((post) => (
             <article key={post.slug} className="py-8 first:pt-0">
               <time className="text-xs text-slate-400 font-medium tracking-wide uppercase">
                 {formatDate(post.date)}

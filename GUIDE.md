@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD031 MD032 MD060 -->
+
 # Personal Website — Setup & Publishing Guide
 
 A step-by-step guide to personalizing, running, and deploying your website.
@@ -112,7 +114,28 @@ Open **`src/data/papers.ts`**. Each paper is an object in the `papers` array.
 
 ---
 
-## Step 6 — Preview locally
+## Step 6 — Add blog posts
+
+Blog posts now live in `content/posts/` as Markdown files.
+
+1. Create a new file like `content/posts/my-first-post.md`
+2. Add frontmatter at the top:
+   ```md
+   ---
+   title: My First Post
+   date: 2026-07-27
+   description: A short summary for the blog index.
+   tags:
+     - research
+     - notes
+   ---
+   ```
+3. Write the post body in normal Markdown below the frontmatter
+4. Use the filename as the slug. `my-first-post.md` becomes `/blog/my-first-post`
+
+---
+
+## Step 7 — Preview locally
 
 ```bash
 npm run dev
@@ -124,7 +147,7 @@ Changes to `src/data/profile.ts` and `src/data/papers.ts` hot-reload instantly.
 
 ---
 
-## Step 7 — Deploy to Vercel (recommended, free)
+## Step 8 — Deploy to Vercel (recommended, free)
 
 Vercel is the easiest way to publish a Next.js site. It takes about 5 minutes.
 
@@ -150,7 +173,7 @@ Vercel is the easiest way to publish a Next.js site. It takes about 5 minutes.
 
 ---
 
-## Step 8 — Custom domain (optional)
+## Step 9 — Custom domain (optional)
 
 To use `yourname.com` instead of `*.vercel.app`:
 
@@ -217,6 +240,7 @@ If you prefer to keep everything on GitHub:
 |---|---|
 | `src/data/profile.ts` | Your name, bio, photo path, links, news |
 | `src/data/papers.ts` | All your papers — add one object per paper |
+| `content/posts/*.md` | Blog posts written in Markdown |
 | `public/profile.jpg` | Your profile photo |
 | `public/cv.pdf` | Your CV |
 | `public/papers/<slug>/teaser.png` | Teaser figure for each paper |
