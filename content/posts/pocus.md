@@ -53,7 +53,7 @@ A newer direction worth flagging is patient self-scanning at home. Purpose-built
 
 ## In short
 
-The right handheld is the one that suits what you scan, who scans it, what you can spend, and the rules you work under. The comparisons don't point to one best device, and neither does this post. Work out your use case, weigh the options against the points above, confirm current specs and clearances with the manufacturers, and get your hands on a device before paying for it.
+No single handheld is best for everything, so the goal here has been to give you a way to choose rather than a name to buy. You now have the criteria that matter and a current read on the options and where AI and home scanning are heading. Use that to shortlist a couple of devices for your own work, then confirm specs and clearances and get hands-on before you buy.
 
 ---
 
