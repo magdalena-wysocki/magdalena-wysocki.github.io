@@ -1,5 +1,5 @@
 ---
-title: An Example Blog Post
+title: Choosing a Handheld POCUS Device
 date: 2026-07-27
 description: Point-of-care ultrasound (POCUS) is ultrasound the treating clinician performs and interprets at the bedside, rather than referring the patient for a formal study that a sonographer acquires and a radiologist or other specialist reads. Portable ultrasound has been around for years, but the wireless, phone-connected handhelds that define today's market mostly arrived from the mid-2010s on, and they have put ultrasound in far more hands. If you're shopping for one, the useful thing to know up front is that no single handheld is best for everything, and the head-to-head studies bear that out. What follows is what actually separates the options, so you can match one to your own situation. 
 tags:
