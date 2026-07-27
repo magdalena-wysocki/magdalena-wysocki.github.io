@@ -28,7 +28,7 @@ Totaled over three to five years, hardware plus subscription plus accessories pl
 
 ## The devices you'll see compared
 
-The handhelds that keep coming up in independent head-to-head comparisons, in alphabetical order, are those from Butterfly Network, Clarius Mobile Health, EchoNous (Kosmos), GE HealthCare (Vscan Air), Mindray (TE Air), and Philips (Lumify) [1, 2, 3]. To describe them rather than endorse any: Butterfly works off a single semiconductor probe designed for whole-body use; Lumify and Kosmos are wired systems with separate transducers for different jobs; Clarius sells separate wireless scanners by application; the Vscan Air probe pairs two transducers, a phased or curved array and a linear array, in one wireless housing; and the Mindray TE Air is a single wireless phased-array probe. Several, including Kosmos and Butterfly, add AI acquisition tools. Two caveats. Those comparison studies tested the Butterfly iQ+, which the iQ3 has since replaced, so published rankings can lag the hardware on sale. And the comparison set is not the whole market: it keeps widening, with ASUS entering the US market via the FDA-cleared LU800 wireless handheld in January 2026 [12] and various lower-profile and value brands now selling alongside the established names, though these newer entrants have far less independent head-to-head data behind them.
+The handhelds that keep coming up in independent head-to-head comparisons, in alphabetical order, are those from Butterfly Network, Clarius Mobile Health, EchoNous (Kosmos), GE HealthCare (Vscan Air), Mindray (TE Air), and Philips (Lumify) [1, 2, 3]. To breifly describe them: Butterfly works off a single semiconductor probe designed for whole-body use; Lumify and Kosmos are wired systems with separate transducers for different jobs; Clarius sells separate wireless scanners by application; the Vscan Air probe pairs two transducers, a phased or curved array and a linear array, in one wireless housing; and the Mindray TE Air is a single wireless phased-array probe. Several, including Kosmos and Butterfly, add AI acquisition tools. Two caveats. Those comparison studies tested the Butterfly iQ+, which the iQ3 has since replaced, so published rankings can lag the hardware on sale. And the comparison set is not the whole market: it keeps widening, with ASUS entering the US market via the FDA-cleared LU800 wireless handheld in January 2026 [12] and various lower-profile and value brands now selling alongside the established names, though these newer entrants have far less independent head-to-head data behind them.
 
 ## What the evidence says
 
@@ -55,9 +55,6 @@ A newer direction worth flagging is patient self-scanning at home. Purpose-built
 
 No single handheld is best for everything, so the goal here has been to give you a way to choose rather than a name to buy. You now have the criteria that matter and a current read on the options and where AI and home scanning are heading. Use that to shortlist a couple of devices for your own work, then confirm specs and clearances and get hands-on before you buy.
 
----
-
-*This post is informational, not a purchasing recommendation; confirm current specs, pricing, and regulatory clearances with manufacturers and regulators before buying.*
 
 ## References
 
