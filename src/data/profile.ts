@@ -62,9 +62,7 @@ export const profile = {
 
   bio: `I am a PhD student at the CAMP chair (Computer Aided Medical Procedures & Augmented Reality) at the Technical University of Munich, advised by Prof. Dr. Nassir Navab. My research focuses on 3D and 4D organ reconstruction from ultrasound imaging, with a particular interest in physics-based neural implicit representations.
 
-I aim to find meaningful connections between imaging physics and modern learning-based methods — rethinking reconstruction from first principles to produce rigorous, inventive solutions for medical imaging. My work spans medical ultrasound, large-scale 3D reconstruction, and surgical scene understanding.
-
-I collaborate with groups at Stanford University, Carnegie Mellon University, École Centrale de Nantes, and the University of Hong Kong. I serve as a reviewer for MICCAI, CVPR, ECCV, MIDL, and several ultrasound journals, and mentor M.Sc. and B.Sc. students at TUM.`,
+I aim to find meaningful connections between imaging physics and modern learning-based methods — rethinking reconstruction from first principles to produce rigorous, inventive solutions for medical imaging. My work spans medical ultrasound, large-scale 3D reconstruction, and surgical scene understanding.`,
 
   // ── Photo ──────────────────────────────────────────────────────────────────
   // Save your photo as public/profile.jpg, then set to "/profile.jpg"
