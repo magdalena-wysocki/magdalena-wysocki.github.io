@@ -1,11 +1,7 @@
 ---
 title: Democratising Medical Ultrasound Means More Than Making the Scanner Portable
 date: 2026-08-25
-description: A recent experience as a patient made me return to a question that has shaped how I think about my research: **what does it actually mean to make advanced healthcare more accessible?**
-
-Living in Munich, I am fortunate to have access to specialised clinicians, advanced diagnostic imaging, and treatment options that remain unevenly available across healthcare systems. Experiencing that system from the patient side made the distinction between access to a technology and access to the expertise required to use it feel less abstract.
-
-Medical ultrasound offers a useful case through which to examine that distinction. The hardware has become smaller, cheaper, and easier to move, and handheld systems can bring imaging into settings where CT or MRI would be impractical. Once the scanner can travel, another question appears: what else has to travel with it?
+description: A recent experience as a patient made me return to a question that has shaped how I think about my research, what does it actually mean to make advanced healthcare more accessible? Living in Munich, I am fortunate to have access to specialised clinicians, advanced diagnostic imaging, and treatment options that remain unevenly available across healthcare systems. Experiencing that system from the patient side made the distinction between access to a technology and access to the expertise required to use it feel less abstract. Medical ultrasound offers a useful case through which to examine that distinction. The hardware has become smaller, cheaper, and easier to move, and handheld systems can bring imaging into settings where CT or MRI would be impractical. Once the scanner can travel, another question appears, what else has to travel with it?
 tags:
   - research
   - ultrasound
